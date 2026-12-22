@@ -1,3 +1,7 @@
+> **Team project** for NYU Deep Learning (Fall 2026), built with Disha Shanbhag and Shreyansh Saurabh. Original repository: [DishaShanbhag/frozen-world](https://github.com/DishaShanbhag/frozen-world).
+>
+> **My part (Krish Jani):** the hidden-state loss study (loss-weight sweep and its effect across all experiments), the hidden-state probe and failure analysis, the loss figures and 3-seed tables, and training and scoring one full seed of every experiment.
+
 <h1 align="center">Frozen World</h1>
 
 <p align="center">
